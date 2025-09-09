@@ -1,0 +1,11 @@
+export const GAME_HEIGHT = 600;                 // px (fixed for v1)
+export const PADDLE_WIDTH = 140;
+export const PADDLE_HEIGHT = 16;
+export const PADDLE_MARGIN_BOTTOM = 24;        // distance from bottom
+export const BRICK_WIDTH = 120;
+export const BRICK_HEIGHT = 40;
+export const BRICK_MIN_SPEED = 140;            // px/s
+export const BRICK_MAX_SPEED = 220;
+export const SPAWN_MIN_MS = 700;
+export const SPAWN_MAX_MS = 1400;
+export const CATCH_ZONE_OFFSET = 80;           // only collect near bottom
